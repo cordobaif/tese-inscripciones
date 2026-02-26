@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripciones TESE - Próximamente en la Nube</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --tese-blue: #004a99;
+            --tese-gold: #d4af37;
+            --dark-gray: #333;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: var(--dark-gray);
+        }
+        .card {
+            background: white;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            max-width: 600px;
+            text-align: center;
+            border-top: 8px solid var(--tese-blue);
+        }
+        .logo-placeholder {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--tese-blue);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--dark-gray);
+        }
+        p {
+            line-height: 1.6;
+            color: #666;
+            margin-bottom: 2rem;
+        }
+        .status-badge {
+            display: inline-block;
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            margin-bottom: 1.5rem;
+            animation: pulse 2s infinite;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            text-align: left;
+            margin-top: 2rem;
+            border-top: 1px solid #eee;
+            padding-top: 2rem;
+        }
+        .feature-item {
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+        }
+        .feature-item::before {
+            content: '✓';
+            color: green;
+            font-weight: bold;
+            margin-right: 8px;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo-placeholder">TESE | Tecnologías Innovadoras</div>
+        <div class="status-badge">Migración a AWS en curso</div>
+        
+        <h1>Sistema de Inscripciones</h1>
+        <p>Estamos migrando nuestra infraestructura a la nube para eliminar las caídas del sistema. El proceso de inscripción será más rápido y seguro que nunca.</p>
+
+        <div class="features">
+            <div class="feature-item">Alta Disponibilidad</div>
+            <div class="feature-item">Seguridad WAF activa</div>
+            <div class="feature-item">Carga sin esperas</div>
+            <div class="feature-item">Auto-escalado dinámico</div>
+        </div>
+
+
+</body>
+</html>
